@@ -1,8 +1,8 @@
 # Juan Paladea
 
-Full-stack developer: APIs, automation and AI agents, with a focus on the backend.
+Developer: APIs, automation and AI agents, with a focus on the backend.
 
-Desarrollador full-stack: APIs, automatizaciones y agentes de IA, con foco en backend.
+Desarrollador: APIs, automatizaciones y agentes de IA, con foco en backend.
 
 ## Work · Trabajo
 
